@@ -1,4 +1,5 @@
 # Enchantments
+Enchantments buff the capabilities of your tool making it more useful\
 _**To view all enchantments in-game use /enchants**_
 
 ## General
@@ -24,6 +25,10 @@ To get enchant slots your tool needs to be a certain level, this level is...  <!
 | Flamethrower | 1-5 | Epic |
 | Tornado | 1-5 | Rare | 
 | Moneyfinder | 1-5 | [Un]Common | <!--What is it?-->
+
+### Recommended enchant order for new players
+
+### Recomended enchant order for later game players (10b/min or more)
 ## Pickaxe Enchantments
 
 ## Sword Enchantments
