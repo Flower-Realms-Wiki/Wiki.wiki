@@ -26,9 +26,9 @@ To get enchant slots your tool needs to be a certain level, this level is...  <!
 | Tornado | 1-5 | Rare | 
 | Moneyfinder | 1-5 | [Un]Common | <!--What is it?-->
 
-### Recommended enchant order for new players
+**Recommended enchant order for new players:**
 
-### Recomended enchant order for later game players (10b/min or more)
+**Recomended enchant order for later game players (10b/min or more)**
 ## Pickaxe Enchantments
 
 ## Sword Enchantments
