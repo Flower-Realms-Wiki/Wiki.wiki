@@ -27,8 +27,10 @@ To get enchant slots your tool needs to be a certain level, this level is...  <!
 | Moneyfinder | 1-5 | [Un]Common | <!--What is it?-->
 
 **Recommended enchant order for new players:**
-
-**Recomended enchant order for later game players (10b/min or more)**
+Lawnmower 1 **→** Moneyfinder 5 **→** Flamethrower 1-5 **→** Tornado 1-5\
+_As a new player if you get lucky and get Meteor at any point don't remove it!_
+**Recommended enchant order for later game players (10b/min or more)**
+Meteror 5 **→** Lawnmower 1 **→** Flamethrower 5 **→** Tornado 5
 ## Pickaxe Enchantments
 
 ## Sword Enchantments
