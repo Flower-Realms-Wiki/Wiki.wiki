@@ -1,0 +1,29 @@
+# Enchantments
+_**To view all enchantments in-game use /enchants**_
+
+## General
+_To enchant a tool find an enchanting table in any of the 3 areas `/desert`, `/mine`, `/farm`_
+### Basic
+Enchanting tools costs shards, for example, to enchant a hoe you need farm shards, for enchanting the pickaxe\
+There are a total of 4 enchant slots on each tool.\
+To get enchant slots your tool needs to be a certain level, this level is...  <!--Please find out exact level for each slot/tool-->
+
+| Enchantment Slot | Shard Type | Number |
+| --- | --- | --- |
+| First Slot | Uncommon | 25 |
+| Second Slot | Rare | 25
+| Third Slot | Epic | 25
+| Fourth Slot | Legendary | 25
+
+
+## Hoe Enchantments
+| Name | Levels | Rarity |
+| --- | --- | --- |
+| Meteror | 1-5 | Legendary |
+| Lawnmower | 1 | Legendary |
+| Flamethrower | 1-5 | Epic |
+| Tornado | 1-5 | Rare | 
+| Moneyfinder | 1-5 | [Un]Common | <!--What is it?-->
+## Pickaxe Enchantments
+
+## Sword Enchantments
