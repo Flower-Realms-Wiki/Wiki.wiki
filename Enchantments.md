@@ -54,3 +54,5 @@ _Note that dust is useless and widely hated by the community_
 | Finisher| 1-5 | Rare |
 | Scratch| 1-5 | Uncommon |
 | Shard Finder| 1-5 | Uncommon | 
+
+**Recommended enchant order for all players:** Power Strike 5 **→** Double Hit 5 **→** Finisher 5 **→** Scratch 5 **→**
