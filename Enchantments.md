@@ -24,7 +24,7 @@ To get enchant slots your tool needs to be a certain level, this level is...  <!
 | Lawnmower | 1 | Legendary |
 | Flamethrower | 1-5 | Epic |
 | Tornado | 1-5 | Rare | 
-| Moneyfinder | 1-5 | [Un]Common | <!--What is it?-->
+| Moneyfinder | 1-5 | Uncommon |
 
 **Recommended enchant order for new players:**
 Lawnmower 1 **→** Moneyfinder 5 **→** Flamethrower 1-5 **→** Tornado 1-5\
@@ -36,13 +36,21 @@ Meteror 5 **→** Lawnmower 1 **→** Flamethrower 5 **→** Tornado 5
 ## Pickaxe Enchantments
 | Name | Levels | Rarity |
 | --- | --- | --- |
-| Veinminer | 1-3-??? | Legendary |
+| Veinminer | 1-5 | Legendary |
 | Explosion | 1-5 | Epic
 | Double Drops | 1-5 | Rare |
 | Overdrive | 1-5 | Rare |
-| Moneyfinder | 1-5 | ??? |
-| Dust | 1 | ??? | 
+| Moneyfinder | 1-5 | Uncommon |
+| Dust | 1 | Common | 
 
-Note that Dust is widely hated by the community
-
+**Recommended enchant order for all players:** Veinminer 5 **→** Double Drops 5 **→** Explosion 5 **→** Overdrive 5\
+_Note that dust is useless and widely hated by the community_
 ## Sword Enchantments
+| Name | Levels | Rarity |
+| --- | --- | --- |
+| Power Strike| 1-5 | Legendary |
+| Sweep| 1-5 | Epic
+| Double Hit | 1-5 | Rare |
+| Finisher| 1-5 | Rare |
+| Scratch| 1-5 | Uncommon |
+| Shard Finder| 1-5 | Uncommon | 
