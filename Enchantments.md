@@ -44,7 +44,7 @@ Meteror 5 **→** Lawnmower 1 **→** Flamethrower 5 **→** Tornado 5
 | Dust | 1 | Common | 
 
 **Recommended enchant order for all players:** Veinminer 5 **→** Double Drops 5 **→** Explosion 5 **→** Overdrive 5\
-_Note that dust is useless and widely hated by the community_
+_Note that dust is useless (regenerates ores faster) and widely hated by the community_
 ## Sword Enchantments
 | Name | Levels | Rarity |
 | --- | --- | --- |
